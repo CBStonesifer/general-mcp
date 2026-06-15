@@ -5,9 +5,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Commands
 
 ```bash
-uv sync --extra dev                      # install all deps including dev
-uv run python -m mcp_server.server      # run server (binds to localhost:8080)
-uv run pytest                           # all tests
+uv sync --extra dev                                                    # install all deps including dev
+uv run python -m mcp_server.server                                    # run server (binds to localhost:8080)
+uv run pytest                                                          # all tests
+uv run pytest tests/test_<client>.py::test_<case>                    # single test
 ```
 
 Health check: `curl localhost:8080/health`
